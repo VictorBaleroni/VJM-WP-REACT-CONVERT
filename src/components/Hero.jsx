@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-[min(calc(100svh-93px),640px)] items-center justify-center overflow-hidden border-b-12 border-amarelo bg-[#22211f] px-4 py-14"
+      className="relative flex min-h-[min(calc(100svh-93px),640px)] items-center justify-center overflow-hidden bg-[#22211f] px-4 py-14"
     >
       <img src={FOTO_FUNDO} alt="" className="absolute inset-0 size-full object-cover motion-safe:animate-aproximar" />
       <div className="absolute inset-0 bg-[#1e1d1b]/90" />
