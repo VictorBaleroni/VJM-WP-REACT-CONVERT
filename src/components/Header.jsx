@@ -10,7 +10,7 @@ const links = [
 ]
 
 // campo de busca com lista de sugestões
-function Busca({ compacta }) {
+function Busca({ compacta, visivel, aoAbrir }) {
   const [texto, setTexto] = useState('')
   const [aberta, setAberta] = useState(false)
   const navegar = useNavigate()
@@ -20,6 +20,7 @@ function Busca({ compacta }) {
     setTexto('')
     setAberta(false)
     navegar(caminho)
+    aoAbrir()
   }
 
   return (
@@ -31,7 +32,7 @@ function Busca({ compacta }) {
       }}
       onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setAberta(false)}
       onKeyDown={(e) => e.key === 'Escape' && setAberta(false)}
-      className="relative w-full md:w-[300px]"
+      className={`relative w-full lg:block lg:w-[300px] ${visivel ? 'block' : 'hidden'}`}
     >
       <input
         type="search"
@@ -115,7 +116,7 @@ export default function Header() {
           </svg>
         </button>
 
-        <Busca compacta={compacta} />
+        <Busca compacta={compacta} visivel={menuAberto} aoAbrir={() => setMenuAberto(false)} />
 
         <nav
           id="menu-principal"

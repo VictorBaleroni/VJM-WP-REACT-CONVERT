@@ -60,7 +60,7 @@ function Pagina({ slug, pagina }) {
       {/* apresentação */}
       <section className={`px-4 py-12 ${grade}`}>
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
-          <div>
+          <div className="motion-safe:animate-surgir">
             <div className="border-l-4 border-ambar pl-5">
               <p className="text-xs font-bold tracking-[0.2em] text-ambar uppercase">Linha de produtos</p>
               <h1 className="mt-2 font-display text-5xl leading-none sm:text-6xl">
@@ -78,7 +78,7 @@ function Pagina({ slug, pagina }) {
             </ul>
             <Botao className="mt-8">Falar com um Especialista</Botao>
           </div>
-          <div className="relative p-5">
+          <div style={{ animationDelay: '250ms' }} className="relative p-5 motion-safe:animate-surgir">
             <span className="absolute top-0 left-0 size-6 border-t-2 border-l-2 border-ambar" />
             <span className="absolute right-0 bottom-0 size-6 border-r-2 border-b-2 border-ambar" />
             <img src={pagina.imagem} alt={nome} className="aspect-[4/3] w-full rounded bg-white object-contain" />

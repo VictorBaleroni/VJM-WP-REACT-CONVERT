@@ -22,7 +22,7 @@ export default function Produtos() {
 
       <div className="relative bg-grafite px-4 py-12 text-center">
         <div className={`pointer-events-none absolute inset-0 ${grade}`} />
-        <div className="relative">
+        <div className="relative motion-safe:animate-surgir">
           <h1 className="text-2xl tracking-wide text-ambar uppercase sm:text-[32px]">
             Peças para Máquinas Pesadas
           </h1>

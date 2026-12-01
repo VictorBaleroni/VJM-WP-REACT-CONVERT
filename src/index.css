@@ -9,6 +9,30 @@
   --color-ambar: #e8a028;
   --color-amarelo: #fdc516;
   --color-whatsapp: #25d366;
+
+  /* efeitos de entrada ao carregar a página
+     ("backwards": depois de terminar não prende o elemento, então o hover continua funcionando) */
+  --animate-surgir: surgir 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  --animate-riscar: riscar 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  --animate-aproximar: aproximar 2s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+
+  @keyframes surgir {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+      filter: blur(6px);
+    }
+  }
+  @keyframes riscar {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  @keyframes aproximar {
+    from {
+      transform: scale(1.12);
+    }
+  }
 }
 
 html {

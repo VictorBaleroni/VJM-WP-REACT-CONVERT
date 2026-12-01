@@ -42,6 +42,8 @@ Depois abra o endereço que aparecer no terminal (normalmente `http://localhost:
 
 - Layout responsivo
 - Cabeçalho fixo que encolhe ao rolar a página
+- No celular, a busca aparece junto com o menu
+- Efeito de entrada ao carregar as páginas (desligado para quem desativa animações)
 - Busca por categoria com sugestões, sem diferenciar acentos
 - Botões de orçamento que abrem o WhatsApp com a mensagem pronta
 - Vídeos verticais que começam a tocar (sem som) quando aparecem na tela
