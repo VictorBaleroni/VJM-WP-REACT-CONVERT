@@ -1,0 +1,17 @@
+import Atendimento from '../components/Atendimento.jsx'
+import Catalogo from '../components/Catalogo.jsx'
+import Contato from '../components/Contato.jsx'
+import Empresa from '../components/Empresa.jsx'
+import Hero from '../components/Hero.jsx'
+
+export default function Inicio() {
+  return (
+    <>
+      <Hero />
+      <Catalogo />
+      <Empresa />
+      <Atendimento />
+      <Contato />
+    </>
+  )
+}

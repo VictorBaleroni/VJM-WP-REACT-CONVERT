@@ -1,0 +1,23 @@
+// Categorias da página de produtos.
+export const produtos = [
+  { slug: 'mangueiras-hidraulicas', nome: 'Mangueiras Hidráulicas', categoria: 'Hidráulico', imagem: '/img/produtos/mangueiras-hidraulicas.png' },
+  { slug: 'rolamentos', nome: 'Rolamentos', categoria: 'Transmissão', imagem: '/img/produtos/rolamentos.jpg' },
+  { slug: 'dentes-unhas', nome: 'Dentes Unhas', categoria: 'Desgaste', imagem: '/img/produtos/dentes-unhas.webp' },
+  { slug: 'bombas-hidraulicas', nome: 'Bombas Hidráulicas', categoria: 'Hidráulico', imagem: '/img/produtos/bombas-hidraulicas.webp' },
+  { slug: 'comandos-hidraulicos', nome: 'Comandos Hidráulicos', categoria: 'Hidráulico', imagem: '/img/produtos/comandos-hidraulicos.webp' },
+  { slug: 'terminais', nome: 'Terminais', categoria: 'Hidráulico', imagem: '/img/produtos/terminais.webp' },
+  { slug: 'mangueiras-arrefecimento', nome: 'Mangueiras de Arrefecimento', categoria: 'Arrefecimento', imagem: '/img/produtos/mangueiras-arrefecimento.webp' },
+  { slug: 'gaxetas-raspadores', nome: 'Gaxetas e Raspadores', categoria: 'Vedação', imagem: '/img/produtos/gaxetas-raspadores.webp' },
+  { slug: 'parafusos', nome: 'Parafusos, Porcas e Arruelas', categoria: 'Fixação', imagem: '/img/produtos/parafusos.webp' },
+  { slug: 'retentores', nome: 'Retentores', categoria: 'Vedação', imagem: '/img/produtos/retentores.webp' },
+  { slug: 'filtros', nome: 'Filtros', categoria: 'Filtragem', imagem: '/img/produtos/filtros.webp' },
+  { slug: 'reparos-cilindros', nome: 'Reparos para Cilindros Hidráulicos', categoria: 'Hidráulico', imagem: '/img/produtos/reparos-cilindros.webp' },
+  { slug: 'conexoes', nome: 'Conexões', categoria: 'Hidráulico', imagem: '/img/produtos/conexoes.webp' },
+  { slug: 'embuchamentos', nome: 'Embuchamentos', categoria: 'Desgaste', imagem: '/img/produtos/embuchamentos.webp' },
+  { slug: 'engates', nome: 'Engates Braçadeiras', categoria: 'Articulação', imagem: '/img/produtos/engates.webp' },
+  { slug: 'engraxadeiras', nome: 'Engraxadeiras', categoria: 'Lubrificação', imagem: '/img/produtos/engraxadeiras.webp' },
+  { slug: 'discos-freio', nome: 'Discos de Freio e Transmissão', categoria: 'Transmissão', imagem: '/img/produtos/discos-freio.webp' },
+  { slug: 'componentes-bombas-hidraulicas', nome: 'Componentes de Bombas Hidráulicas', categoria: 'Hidráulico', imagem: '/img/produtos/componentes-bombas-hidraulicas.webp' },
+  { slug: 'escapes', nome: 'Silenciosos e Escapes', categoria: 'Escapamento', imagem: '/img/produtos/escapes.webp' },
+  { slug: 'juntas-transmissoes', nome: 'Juntas e Transmissões', categoria: 'Transmissão', imagem: '/img/produtos/juntas-transmissoes.webp' },
+]

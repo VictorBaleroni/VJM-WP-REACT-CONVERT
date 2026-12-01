@@ -1,0 +1,3191 @@
+{
+ "paginas": {
+  "bombas-hidraulicas": {
+   "nome": "Bombas Hidráulicas",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em Bombas hidráulicas. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Bombas Hidráulicas para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-07-bombahid-main.webp",
+   "descricao": "Oferecemos Bombas Hidráulicas de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Bombas Hidráulicas",
+      true
+     ],
+     [
+      " e Componentes",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-motor-hid-fechado-icon.webp",
+      "titulo": "Bombas hidráulicas de circuito fechado",
+      "texto": "Utilizadas principalmente em sistemas de transmissão hidrostática e aplicações que exigem controle preciso."
+     },
+     {
+      "icone": "/img/categorias/2026-08-motor-hid-aberto-icon.webp",
+      "titulo": "Bombas hidráulicas de circuito aberto",
+      "texto": "comuns em sistemas que precisam fornecer fluxo continuamente aos componentes hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bomba-eng-icon.webp",
+      "titulo": "Bombas de engrenagens",
+      "texto": "simples, resistentes e utilizadas em sistemas hidráulicos de menor complexidade."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bomba-paleta-icon.webp",
+      "titulo": "Bombas de palhetas",
+      "texto": "oferecem fluxo mais uniforme e são utilizadas em diferentes sistemas hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-bomba-slide-1.webp",
+    "/img/categorias/2026-08-bomba-slide-2.webp",
+    "/img/categorias/2026-08-bomba-slide-3.webp",
+    "/img/categorias/2026-08-bomba-slide-4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Bomba Hidráulicas",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de rolamentos vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de rolamentos para máquinas pesadas, incluindo modelos rígidos de esferas, rolos cilíndricos, rolos cônicos, autocompensadores e agulhas, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Quais tipos de bombas hidráulicas vocês trabalham?",
+     [
+      "Trabalhamos com diferentes tipos de bombas hidráulicas para máquinas pesadas, incluindo bombas de engrenagens, pistões e palhetas, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a bomba hidráulica ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, da pressão e vazão necessárias, além das especificações do sistema hidráulico. Nossa equipe pode auxiliar na identificação da bomba correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com bombas hidráulicas para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com bombas hidráulicas compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para especificações ou modelos específicos, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma bomba hidráulica precisa ser substituída?",
+     [
+      "Perda de pressão, redução de vazão, ruídos anormais, vazamentos, superaquecimento e dificuldade no funcionamento dos componentes hidráulicos são alguns dos principais sinais de que a bomba pode precisar de manutenção ou substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de bombas hidráulicas pelo código ou modelo?",
+     [
+      "Sim. Podemos auxiliar na identificação da bomba hidráulica através do código, modelo, medidas e características da aplicação, facilitando a escolha da peça correta para substituição."
+     ]
+    ],
+    [
+     "Como saber se uma bomba hidráulica precisa ser substituído?",
+     [
+      "Ruídos anormais, folgas excessivas, superaquecimento, vibrações e desgaste visível são alguns dos principais sinais de que a bomba pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de bombas hidráulicas pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a bomba através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "comandos-hidraulicos": {
+   "nome": "Comandos Hidráulicos",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em comandos hidráulicos. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Comandos Hidráulicos ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-comando-main.webp",
+   "descricao": "Oferecemos comandos hidráulicos de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Comandos Hidráulicos",
+      true
+     ],
+     [
+      " e Componentes",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-comando-hid-mono-icon.webp",
+      "titulo": "Comando Hidráulico Monobloco",
+      "texto": "Corpo único em peça única; mais compacto, econômico e indicado para funções básicas com menor vazão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bomba-hid-Modular-icon.webp",
+      "titulo": "Comando Hidráulico Modular",
+      "texto": "Formado por blocos acoplados, permite adicionar ou remover seções de válvulas conforme a necessidade da máquina."
+     },
+     {
+      "icone": "/img/categorias/2026-08-comando-hid-aberto.webp",
+      "titulo": "Comando hidráulico de centro aberto",
+      "texto": "Utilizado em sistemas nos quais o óleo circula pelo comando quando as válvulas estão em posição neutra."
+     },
+     {
+      "icone": "/img/categorias/2026-08-comando-hid-fechado.webp",
+      "titulo": "Comando hidráulico de centro fechado",
+      "texto": "Mantém a pressão do sistema quando o comando está em neutro, sendo comum em sistemas hidráulicos mais modernos."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-comando-slide-1.webp",
+    "/img/categorias/2026-08-comando-slide-2.webp",
+    "/img/categorias/2026-08-comando-slide-3.webp",
+    "/img/categorias/2026-08-comando-slide-4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Comando Hidraulico",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de comandos hidráulicos vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de comandos hidráulicos para máquinas pesadas, incluindo modelos direcionais, monobloco, modulares e proporcionais, conforme a necessidade e as características de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o comandos hidráulico ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, das cargas suportadas e das dimensões do alojamento e do eixo. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com comandos hidráulicos para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com comandos hidráulicos compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um comando hidráulico precisa ser substituído?",
+     [
+      "Ruídos anormais, vazamentos de óleo, perda de força ou pressão, superaquecimento e movimentos irregulares são alguns dos principais sinais de que o comando hidráulico pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de comandos hidráulicos pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o comando hidráulico através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "componentes-bombas-hidraulicas": {
+   "nome": "Componentes-Bombas-Hidráulicas",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em componentes bombas hidraulicas. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Componentes de Bombas Hidráulicas para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-comp-bomba-icon.webp",
+   "descricao": "Oferecemos componentes de bombas hidráulicas de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Componentes de Bombas Hidráulicas",
+      true
+     ],
+     [
+      " e outros",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-eng-bomba-icon.webp",
+      "titulo": "Engrenagens hidráulicas",
+      "texto": "Utilizadas em bombas de engrenagens para gerar o fluxo do fluido hidráulico."
+     },
+     {
+      "icone": "/img/categorias/2026-08-eixom-bomba-icon.webp",
+      "titulo": "Eixos de acionamento",
+      "texto": "responsáveis por transmitir o movimento do motor ou sistema de acionamento para a bomba."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bloco-bomba-icon.webp",
+      "titulo": "Blocos de cilindros",
+      "texto": "Componentes das bombas de pistões que acomodam os pistões e participam do processo de bombeamento."
+     },
+     {
+      "icone": "/img/categorias/2026-08-placas-bomba-icon.webp",
+      "titulo": "Placas de pressão",
+      "texto": "Auxiliam no controle e direcionamento do fluxo dentro da bomba."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-componentes-P1.webp",
+    "/img/categorias/2026-08-componentes-P3.webp",
+    "/img/categorias/2026-08-componentes-P4.webp",
+    "/img/categorias/2026-08-compP5.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Componente",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de componentes para bombas hidráulicas vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de componentes para bombas hidráulicas de máquinas pesadas, incluindo engrenagens, eixos, carcaças, placas de encosto e kits de vedação, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o componente ideal para minha bomba hidráulica?",
+     [
+      "A escolha depende do modelo do equipamento, do tipo de bomba, da pressão de trabalho e das dimensões dos componentes internos. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com componentes de bombas hidráulicas para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com componentes compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um componente da bomba hidráulica precisa ser substituído?",
+     [
+      "Ruídos anormais, perda de pressão, superaquecimento, vazamentos e desgaste visível são alguns dos principais sinais de que o componente pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de componentes pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o componente através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "conexoes": {
+   "nome": "Conexões",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em conexões. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Conexão de mangueiras para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-conexoes-main-slide.webp",
+   "descricao": "Oferecemos conexão de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Conexão",
+      true
+     ],
+     [
+      " e Componentes",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-conexao-reto-icon.webp",
+      "titulo": "Conexões retas",
+      "texto": "Utilizadas para unir mangueiras, tubos e componentes hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-conexao-45-icon.webp",
+      "titulo": "Conexões em 45°",
+      "texto": "Permitem mudanças de direção moderadas nas linhas hidráulicas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-conexao-90-icon.webp",
+      "titulo": "Conexões em 90°",
+      "texto": "Utilizadas para mudanças de direção em espaços reduzidos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-conexoes-T-icon.webp",
+      "titulo": "Conexões T",
+      "texto": "permitem a ramificação de uma linha hidráulica em duas direções."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-conexao-P4.webp",
+    "/img/categorias/2026-08-conexao-P3.webp",
+    "/img/categorias/2026-08-conexao-P2.webp",
+    "/img/categorias/2026-08-conexao-P1.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Conexão",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de conexões hidráulicas vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de conexões hidráulicas para máquinas pesadas, incluindo modelos retos, 45°, 90°, adaptadores, uniões e niples, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a conexão hidráulica ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, da pressão de trabalho e das dimensões da rosca e da mangueira. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com conexões hidráulicas para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com conexões hidráulicas compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma conexão hidráulica precisa ser substituída?",
+     [
+      "Vazamentos, rosca danificada, corrosão, trincas e perda de pressão no sistema são alguns dos principais sinais de que a conexão pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de conexões pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a conexão através do código gravado na peça ou pelas medidas, tipo de rosca e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "dentes-unhas": {
+   "nome": "Dentes-Unhas-Suportes",
+   "mensagem": "Olá! Vim pelo site da VJM e tenho interesse em dentes e unhas para máquinas pesadas. Gostaria de verificar disponibilidade e aplicações.",
+   "titulo": [
+    [
+     "Dentes, Unhas e Suportes para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-dente-main.webp",
+   "descricao": "Oferecemos dentes, unhas e suportes de alta qualidade, desenvolvidos para garantir resistência, durabilidade e excelente desempenho em máquinas pesadas e diferentes aplicações.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Dentes",
+      true
+     ],
+     [
+      " e Componentes de Desgaste",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-dente-fino-icon.webp",
+      "titulo": "Dentes Pontiagudos",
+      "texto": "Perfil longo e fino para terras muito compactas ou argila dura."
+     },
+     {
+      "icone": "/img/categorias/2026-08-dente-desgaste-icon.webp",
+      "titulo": "Dentes de Abrasão",
+      "texto": "Desenvolvidos para solos extremos com presença de areia grossa, minérios ou calcário."
+     },
+     {
+      "icone": "/img/categorias/2026-08-dente-retro-icon.webp",
+      "titulo": "Dentes Retroescavadeira",
+      "texto": "Pontiagudo, ideal para solos duros, argila compacta e pedras."
+     },
+     {
+      "icone": "/img/categorias/2026-08-dente-refor-icon.webp",
+      "titulo": "Dentes Reforçados",
+      "texto": "Possuem mais material de desgaste nas pontas e formato projetado para suportar forte impacto e abrasão prolongada."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-dente-slide-1.webp",
+    "/img/categorias/2026-08-dente-slide-2.webp",
+    "/img/categorias/2026-08-dente-slide-3.webp",
+    "/img/categorias/2026-08-dente-slide-4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Dente",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de unhas, dentes e suportes vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de unhas, dentes e suportes para máquinas pesadas, atendendo diferentes modelos de caçambas e aplicações conforme a necessidade de cada equipamento."
+     ]
+    ],
+    [
+     "Como escolher a unha, o dente ou suporte ideal para minha máquina?",
+     [
+      "A escolha depende do modelo da máquina, da aplicação, do tipo de caçamba e das condições de trabalho do equipamento. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com unhas, dentes e suportes para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com unhas, dentes e suportes compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma unha, dente ou suporte precisa ser substituído?",
+     [
+      "Desgaste excessivo, perda do formato original, trincas, deformações, folgas e redução do desempenho durante a operação são alguns dos principais sinais de que a unha, o dente ou o suporte pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de unhas, dentes e suportes pelo código ou medida?",
+     [
+      "Sim. Podemos auxiliar na identificação da peça através do código, medidas, modelo da máquina ou características da aplicação, facilitando a escolha e substituição correta."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de rolamentos pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o rolamento através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "discos-freio": {
+   "nome": "Discos de Freio e Transmissão",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em discos de freio e transmissão. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Discos de Freio e Separadores para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-discos-freio-main.webp",
+   "descricao": "Oferecemos Discos de Freio e Transmissão de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Discos de Freio",
+      true
+     ],
+     [
+      " e Componentes de Transmissão",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-disco-umido-icon.webp",
+      "titulo": "Discos de freio úmidos",
+      "texto": "Trabalham imersos em óleo e são comuns em sistemas de freio de máquinas pesadas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-disco-freio-fric-icon.webp",
+      "titulo": "Discos de freio de fricção",
+      "texto": "Possuem material de atrito desenvolvido para proporcionar frenagem eficiente."
+     },
+     {
+      "icone": "/img/categorias/2026-08-disco-sep-icon.webp",
+      "titulo": "Discos separadores de freio",
+      "texto": "Trabalham em conjunto com os discos de fricção nos conjuntos de freio."
+     },
+     {
+      "icone": "/img/categorias/2026-08-disco-alt-res-icon.webp",
+      "titulo": "Discos de freio de alta resistência",
+      "texto": "Desenvolvidos para suportar cargas, temperaturas e ciclos intensos de operação."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-discoP1.webp",
+    "/img/categorias/2026-08-discoP2.webp",
+    "/img/categorias/2026-08-discoP3.webp",
+    "/img/categorias/2026-08-discoP4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Disco",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de discos de freios e separadores vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de discos de freios e separadores para máquinas pesadas, incluindo modelos de aço temperado, sinterizados e ventilados, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o disco de freio ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, das cargas suportadas e das dimensões do conjunto de freio. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com discos de freios para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com discos de freios e separadores compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um disco de freio precisa ser substituído?",
+     [
+      "Ruídos anormais, redução na eficiência de frenagem, superaquecimento, empenamento e desgaste visível são alguns dos principais sinais de que o disco pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de discos e separadores pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o disco ou separador através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "embuchamentos": {
+   "nome": "Embuchamentos",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em embuchamentos. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Embuchamento para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-embuchamento-main.webp",
+   "descricao": "Oferecemos embuchamento de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Embuchamentos",
+      true
+     ],
+     [
+      " e Componentes de Desgaste",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-bucha-art-icon.webp",
+      "titulo": "Buchas de articulação",
+      "texto": "Utilizadas nos pontos de articulação entre componentes móveis da máquina."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bucha-braco-icon.webp",
+      "titulo": "Buchas de braço",
+      "texto": "Aplicadas nos pontos de movimentação dos braços de escavadeiras e outras máquinas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bucha-pino-icon.webp",
+      "titulo": "Buchas de pino",
+      "texto": "Trabalham em conjunto com pinos para permitir movimentos articulados."
+     },
+     {
+      "icone": "/img/categorias/2026-08-bucha-balancin.webp",
+      "titulo": "Buchas de balancim",
+      "texto": "Utilizadas nos pontos de articulação de balancins e componentes similares."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-embuchamentoP4.webp",
+    "/img/categorias/2026-08-embuchamentoP3.webp",
+    "/img/categorias/2026-08-embuchamentoP2.webp",
+    "/img/categorias/2026-08-embuchamentoP1.webp"
+   ],
+   "maquinas": false,
+   "ajuda": null,
+   "perguntas": [
+    [
+     "Quais tipos de buchas vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de buchas para máquinas pesadas, incluindo modelos de bronze, buchas bipartidas, buchas de articulação e buchas de pino, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a bucha ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, do ponto de articulação, das cargas suportadas e das dimensões do alojamento e do pino. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com buchas para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com buchas compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma bucha precisa ser substituída?",
+     [
+      "Folgas excessivas nos pinos, ruídos anormais na articulação, desgaste visível, vazamento de graxa e movimentos irregulares são alguns dos principais sinais de que a bucha pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de buchas pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a bucha através do código gravado na peça ou pelas medidas (diâmetro interno, externo e comprimento) e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "engates": {
+   "nome": "Engates",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em engates. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Engates hidráulicos para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-engates-rap-main.webp",
+   "descricao": "Oferecemos engates de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "engates",
+      true
+     ],
+     [
+      " e Componentes de Articulação",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-engate-hid-icon.webp",
+      "titulo": "Engates rápidos hidráulicos",
+      "texto": "Permitem conectar e desconectar mangueiras e linhas hidráulicas com rapidez."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engate-plan-icon.webp",
+      "titulo": "Engates rápidos face plana",
+      "texto": "Minimizam a perda de fluido e a entrada de contaminantes durante a conexão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engate-esf-icon.webp",
+      "titulo": "Engates rápidos de esfera",
+      "texto": "Utilizam mecanismo de esfera para realizar a conexão e o travamento."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engate-ros-icon.webp",
+      "titulo": "Engates rápidos de rosca",
+      "texto": "Oferecem conexão mais segura para aplicações sujeitas a vibrações e altas pressões."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-engateP1.webp",
+    "/img/categorias/2026-08-engateP2.webp",
+    "/img/categorias/2026-08-engateP3.webp",
+    "/img/categorias/2026-08-engateP4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Engate",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de engates vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de engates hidráulicos para máquinas pesadas, incluindo modelos de face plana, ponta cônica, rosqueáveis e de engate rápido, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o engate ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, da pressão de trabalho e das dimensões da rosca e do diâmetro de acoplamento. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com engates para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com engates compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um engate precisa ser substituído?",
+     [
+      "Vazamentos, dificuldade de acoplamento, desgaste na trava, corrosão e perda de pressão no sistema são alguns dos principais sinais de que o engate pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de engates pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o engate através do código gravado na peça ou pelas medidas, tipo de rosca e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "engraxadeiras": {
+   "nome": "Engraxadeiras",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em engraxadeiras. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "engraxadeira para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-engraxadeira-new-main.webp",
+   "descricao": "Oferecemos engraxadeira de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "engraxadeiras",
+      true
+     ],
+     [
+      " e Componentes de Lubrificação",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-engraxadeira-mao-icon.webp",
+      "titulo": "Engraxadeiras manuais",
+      "texto": "Acionadas manualmente e indicadas para serviços de lubrificação periódica."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engraxadeira-pne-icon.webp",
+      "titulo": "Engraxadeiras pneumáticas",
+      "texto": "Utilizam ar comprimido para aplicar graxa com maior rapidez."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engraxadeira-pres-icon.webp",
+      "titulo": "Engraxadeiras de alta pressão",
+      "texto": "Desenvolvidas para aplicar graxa em pontos que exigem maior pressão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-engraxadeira-alav-icon.webp",
+      "titulo": "Engraxadeiras de alavanca",
+      "texto": "Possuem acionamento por alavanca e são comuns em operações de manutenção."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-engraxadeiraP1.webp",
+    "/img/categorias/2026-08-engraxadeiraP2.webp",
+    "/img/categorias/2026-08-engraxadeiraP3.webp",
+    "/img/categorias/2026-08-engraxadeiraP4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Engraxadeira",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de engraxadeiras vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de engraxadeiras para máquinas pesadas, incluindo modelos retos, curvos, de rosca cônica e botão, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a engraxadeira ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, do ponto de lubrificação, do tipo de rosca e do ângulo de acesso necessário. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com engraxadeiras para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com engraxadeiras compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma engraxadeira precisa ser substituída?",
+     [
+      "Entupimento, dificuldade de encaixe da pistola de graxa, vazamento de lubrificante e rosca danificada são alguns dos principais sinais de que a engraxadeira pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de engraxadeiras pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a engraxadeira através do código gravado na peça ou pelas medidas, tipo de rosca e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "escapes": {
+   "nome": "Silenciosos e Escapes",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em silenciosos e escapes. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Silenciosos e Escapes para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-escapamento-main.webp",
+   "descricao": "Oferecemos silenciosos e escapes de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Silenciosos e Escapes",
+      true
+     ],
+     [
+      " e Componentes de Escapamento",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-escape-vert-icon.webp",
+      "titulo": "Silenciosos verticais",
+      "texto": "Comuns em tratores, escavadeiras e outras máquinas com sistema de escape vertical."
+     },
+     {
+      "icone": "/img/categorias/2026-08-escap-hor-icon.webp",
+      "titulo": "Silenciosos horizontais",
+      "texto": "Utilizados quando o sistema de escapamento possui instalação horizontal."
+     },
+     {
+      "icone": "/img/categorias/2026-08-escap-oval-icon.webp",
+      "titulo": "Silenciosos Oval",
+      "texto": "Utilizados quando o sistema precisa de economia em espaço"
+     },
+     {
+      "icone": "/img/categorias/2026-08-escap-linha-icon.webp",
+      "titulo": "Tubos de escape",
+      "texto": "Conduzem os gases do motor até a saída do sistema."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-escapeP1.webp",
+    "/img/categorias/2026-08-escapeP2.webp",
+    "/img/categorias/2026-08-escapeP3.webp",
+    "/img/categorias/2026-08-escapeP4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "escape",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de escapamentos e silenciosos vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de escapamentos e silenciosos para máquinas pesadas, incluindo modelos verticais, horizontais, curvos e retos, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o escapamento ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, da potência do motor e das dimensões de encaixe e diâmetro. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com escapamentos para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com escapamentos e silenciosos compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um escapamento precisa ser substituído?",
+     [
+      "Ruídos anormais, perda de potência, corrosão, trincas e vazamento de gases são alguns dos principais sinais de que o escapamento pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de escapamentos pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o escapamento através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "filtros": {
+   "nome": "Filtros",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em filtros. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Filtros para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-filtro-main-slide.png",
+   "descricao": "Oferecemos filtros de alta qualidade para garantir máxima eficiência, proteção e desempenho dos sistemas de máquinas pesadas, contribuindo para maior durabilidade e confiabilidade dos equipamentos.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Filtros",
+      true
+     ],
+     [
+      " e Componentes de Filtragem",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-filtro-oleo-icon.webp",
+      "titulo": "Filtros de óleo",
+      "texto": "Removem impurezas do óleo lubrificante do motor."
+     },
+     {
+      "icone": "/img/categorias/2026-08-filtro-comb-icon.webp",
+      "titulo": "Filtros de combustível",
+      "texto": "Retêm água, partículas e contaminantes presentes no combustível."
+     },
+     {
+      "icone": "/img/categorias/2026-08-filtro-ar-icon.webp",
+      "titulo": "Filtros de ar do motor",
+      "texto": "Impedem a entrada de poeira e partículas no sistema de admissão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-filtro-sep-a-icon.webp",
+      "titulo": "Filtros separadores de água",
+      "texto": "Separam a água do combustível, protegendo o sistema de injeção."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-filtroP4.webp",
+    "/img/categorias/2026-08-filtroP1.webp",
+    "/img/categorias/2026-08-filtroP2.webp",
+    "/img/categorias/2026-08-filtroP3.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Filtro",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de filtros vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de filtros para máquinas pesadas, incluindo filtros de óleo, de combustível, de ar, hidráulicos e de transmissão, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o filtro ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, do tipo de fluido ou fluxo filtrado e das dimensões do alojamento. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com filtros para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com filtros compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um filtro precisa ser substituído?",
+     [
+      "Perda de potência, aumento no consumo de combustível, fumaça excessiva, contaminação do fluido e o intervalo de manutenção recomendado pelo fabricante são alguns dos principais sinais de que o filtro precisa ser trocado."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de filtros pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o filtro através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "gaxetas-raspadores": {
+   "nome": "Gaxetas e Raspadores",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em gaxetas raspadores. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Gaxetas e Raspadores para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-07-gaxeta-main.webp",
+   "descricao": "Oferecemos Gaxetas e Raspadores de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Gaxetas e Raspadores",
+      true
+     ],
+     [
+      " e Componentes de Vedação",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-gaxeta-haste-icon.webp",
+      "titulo": "Gaxetas de haste",
+      "texto": "Vedam a haste do cilindro hidráulico, evitando vazamentos de óleo."
+     },
+     {
+      "icone": "/img/categorias/2026-08-gaxeta-pistao-icon.webp",
+      "titulo": "Gaxetas de pistão",
+      "texto": "Fazem a vedação entre o pistão e o cilindro."
+     },
+     {
+      "icone": "/img/categorias/2026-08-gaxeta-u-icon.webp",
+      "titulo": "Gaxetas tipo U",
+      "texto": "Possuem perfil em formato de U e são muito utilizadas em cilindros hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-gaxeta-V-icon.webp",
+      "titulo": "Gaxetas tipo V",
+      "texto": "Indicadas para aplicações que exigem boa capacidade de vedação sob pressão."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-gaxetaP1.webp",
+    "/img/categorias/2026-08-gaxetaP4.webp",
+    "/img/categorias/2026-08-gaxeta-P3.webp",
+    "/img/categorias/2026-08-gaxeta-P2.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "gaxetas e raspadores",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de gaxetas e raspadores vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de gaxetas e raspadores para máquinas pesadas, incluindo perfis em poliuretano, nitrílico e PTFE, em diversos formatos e dimensões, conforme a necessidade de cada aplicação hidráulica."
+     ]
+    ],
+    [
+     "Como escolher a gaxeta ou raspador ideal para meu cilindro?",
+     [
+      "A escolha depende do modelo do cilindro, da aplicação, das pressões de trabalho e das dimensões da haste e do alojamento. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com gaxetas e raspadores para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com gaxetas e raspadores compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma gaxeta ou raspador precisa ser substituído?",
+     [
+      "Vazamentos de óleo, ressecamento, endurecimento, trincas e desgaste visível na borda de vedação são alguns dos principais sinais de que a gaxeta ou raspador pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de gaxetas e raspadores pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a gaxeta ou raspador através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "juntas-transmissoes": {
+   "nome": "Juntas e Transmissões",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em juntas e transmissões. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Juntas e Transmissões para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-juntas-ap-main.webp",
+   "descricao": "Oferecemos juntas e transmissões de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Juntas e Transmissões",
+      true
+     ],
+     [
+      " e Componentes",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-junta-tra-icon.webp",
+      "titulo": "Juntas de transmissão",
+      "texto": "Utilizadas na vedação entre componentes do sistema de transmissão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-junta-red-icon.webp",
+      "titulo": "Juntas de diferencial",
+      "texto": "Auxiliam na vedação das carcaças e componentes do diferencial."
+     },
+     {
+      "icone": "/img/categorias/2026-08-juntas-camb-icon.webp",
+      "titulo": "Juntas de caixa de câmbio",
+      "texto": "Utilizadas na vedação entre as partes da transmissão."
+     },
+     {
+      "icone": "/img/categorias/2026-08-juntas-carc-icon.webp",
+      "titulo": "Juntas de carcaça",
+      "texto": "Aplicadas na união de carcaças e tampas de componentes mecânicos."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-juntaP1.webp",
+    "/img/categorias/2026-08-juntaP2.webp",
+    "/img/categorias/2026-08-juntaP3.webp",
+    "/img/categorias/2026-08-juntaP4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "junta",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de juntas e componentes de transmissão vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de juntas e componentes de transmissão para máquinas pesadas, incluindo juntas universais, homocinéticas, discos de embreagem e eixos cardan, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a junta ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, do torque transmitido e das dimensões do eixo e do encaixe. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com juntas de transmissão para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com juntas e componentes de transmissão compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma junta de transmissão precisa ser substituída?",
+     [
+      "Ruídos anormais, folgas excessivas, vibrações, trepidação durante a movimentação e desgaste visível são alguns dos principais sinais de que a junta pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de juntas pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a junta através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "mangueiras-arrefecimento": {
+   "nome": "Mangueiras de Arrefecimento",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em mangueiras arrefecimento. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Mangueiras de Arrefecimento para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-arrefecimento-main.webp",
+   "descricao": "Oferecemos mangueiras de arrefecimento de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Rolamentos",
+      true
+     ],
+     [
+      " e Componentes de Transmissão",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-arrefecimento-rad-sup-icon.webp",
+      "titulo": "Mangueira superior do radiador",
+      "texto": "Conecta o motor à parte superior do radiador."
+     },
+     {
+      "icone": "/img/categorias/2026-08-arrefecimento-rad-inf-icon.webp",
+      "titulo": "Mangueira inferior do radiador",
+      "texto": "Faz a ligação entre a parte inferior do radiador e o motor."
+     },
+     {
+      "icone": "/img/categorias/2026-08-arrefecimento-que-icon.webp",
+      "titulo": "Mangueira reta",
+      "texto": "Utilizada em trechos de conexão que não exigem curvas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-mangueira-arref-icon.webp",
+      "titulo": "Mangueira em cotovelo",
+      "texto": "Indicada para mudanças de direção no sistema."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-arrefecimento-slide-4.webp",
+    "/img/categorias/2026-08-arrefecimento-slide-3.webp",
+    "/img/categorias/2026-08-arrefecimento-slide-2.webp",
+    "/img/categorias/2026-08-arrefecimento-slide-1.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Mangueira arrefecimento",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de mangueiras de arrefecimento vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de mangueiras de arrefecimento para máquinas pesadas, incluindo modelos retos, curvados, flexíveis e reforçados com trama de aramida ou aço, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher a mangueira de arrefecimento ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, da pressão e temperatura de trabalho e do diâmetro e comprimento necessários. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com mangueiras de arrefecimento para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com mangueiras de arrefecimento compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se uma mangueira de arrefecimento precisa ser substituída?",
+     [
+      "Rachaduras, ressecamento, abaulamentos, vazamentos de fluido e endurecimento da borracha são alguns dos principais sinais de que a mangueira pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de mangueiras pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a mangueira através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "mangueiras-hidraulicas": {
+   "nome": "Mangueiras Hidráulicas",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em mangueiras hidráulicas. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Mangueiras ",
+     false
+    ],
+    [
+     "Hidráulicas",
+     true
+    ],
+    [
+     " para Máquinas Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-07-mangueira-news.webp",
+   "descricao": "Encontre mangueiras hidráulicas, conexões e componentes para diferentes aplicações em máquinas pesadas, com atendimento especializado para ajudar você a encontrar a solução certa.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": {
+    "titulo": [
+     [
+      "Encontre a ",
+      false
+     ],
+     [
+      "Solução Certa",
+      true
+     ],
+     [
+      " para sua Máquina",
+      false
+     ]
+    ],
+    "paragrafos": [
+     "Na VJM você encontra soluções em mangueiras hidráulicas para diferentes aplicações em máquinas e equipamentos da linha pesada.",
+     "Trabalhamos com mangueiras, conexões, terminais e outros componentes hidráulicos, além da montagem de mangueiras conforme a necessidade de cada aplicação.",
+     "Nossa equipe auxilia na identificação da opção adequada de acordo com a máquina, medida, conexão ou referência informada pelo cliente."
+    ],
+    "itens": [
+     {
+      "icone": "/img/categorias/2026-07-mangueira-icon.png",
+      "titulo": "Mangueiras Hidráulicas",
+      "texto": "Diversas pressões, medidas e aplicações."
+     },
+     {
+      "icone": "/img/categorias/2026-07-conexao-icon.png",
+      "titulo": "Conexões e Terminais",
+      "texto": "Componentes compatíveis com sua máquina."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Montagem sob Medida",
+      "texto": "Conforme a necessidade de cada aplicação."
+     },
+     {
+      "icone": "/img/categorias/2026-07-suporte-online-icon.png",
+      "titulo": "Consultoria Técnica",
+      "texto": "Ajudamos a identificar a opção correta."
+     }
+    ]
+   },
+   "linha": {
+    "titulo": [
+     [
+      "Mangueiras",
+      true
+     ],
+     [
+      " e Componentes Hidráulicos",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-07-mangueira-amarelo-icon.png",
+      "titulo": "Mangueiras Hidráulicas",
+      "texto": "Opções para diferentes aplicações, medidas e necessidades do sistema hidráulico."
+     },
+     {
+      "icone": "/img/categorias/2026-07-conexao-diver-icon.png",
+      "titulo": "Conexões Hidráulicas",
+      "texto": "Conexões para diferentes montagens e aplicações em equipamentos da linha pesada."
+     },
+     {
+      "icone": "/img/categorias/2026-07-terminal-man-icon.png",
+      "titulo": "Terminais",
+      "texto": "Terminais para montagem e substituição de conjuntos hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-07-engate-icon.png",
+      "titulo": "Engates e Componentes",
+      "texto": "Soluções complementares para manutenção e reposição do sistema hidráulico."
+     },
+     {
+      "icone": "/img/categorias/2026-07-tes-man-icon.png",
+      "titulo": "Mangueiras Sob Medida",
+      "texto": "Montagem conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-07-mangueiraHid1.webp",
+    "/img/categorias/2026-07-mangueiraHid-3.webp",
+    "/img/categorias/2026-07-mangueiraHid2.webp",
+    "/img/categorias/2026-07-mangueiraHid4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Mangueira ou Conexão",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Vocês montam mangueiras hidráulicas sob medida?",
+     [
+      "Sim. A montagem é realizada de acordo com as características e necessidades de cada aplicação."
+     ]
+    ],
+    [
+     "Além de mangueiras, quais produtos hidráulicos vocês trabalham?",
+     [
+      "Trabalhamos com diferentes soluções para sistemas hidráulicos, incluindo mangueiras, conexões, terminais, bombas, comandos e outros componentes.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Quais tamanhos de mangueiras hidráulicas vocês trabalham?",
+     [
+      "Trabalhamos com as medidas de mangueiras hidráulicas mais utilizadas no mercado, atendendo diferentes pressões e aplicações.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Qual o prazo médio para montagem de uma mangueira hidráulica?",
+     [
+      "Em condições normais e com os componentes disponíveis, a montagem leva em média 15 a 30 minutos.",
+      "O prazo pode variar conforme o tipo de mangueira, terminais, conexões e quantidade solicitada."
+     ]
+    ],
+    [
+     "Quais tipos de mangueiras vocês trabalham?",
+     [
+      "Trabalhamos principalmente com mangueiras destinadas a sistemas hidráulicos de máquinas e equipamentos da linha pesada, em diferentes especificações de pressão e aplicação."
+     ]
+    ]
+   ]
+  },
+  "parafusos": {
+   "nome": "Parafusos-Porcas-Arruelas",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em parafusos. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Parafusos, Porcas e Arruelas para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-parafuso-main-s.webp",
+   "descricao": "Oferecemos Parafusos, Porcas e Arruelas de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Parafusos, Porcas e Arruelas",
+      true
+     ],
+     [
+      " e Componentes de Fixação",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-parafuso-sext-icon.webp",
+      "titulo": "Parafusos sextavados",
+      "texto": "Utilizados em diversas fixações estruturais e componentes mecânicos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-parafuso-pris-icon.webp",
+      "titulo": "Parafusos prisioneiros",
+      "texto": "Utilizados na fixação de componentes que exigem montagem e desmontagem frequentes."
+     },
+     {
+      "icone": "/img/categorias/2026-08-parafuso-flange-icon.webp",
+      "titulo": "Parafusos de flange",
+      "texto": "Possuem flange integrada à cabeça, distribuindo melhor a carga sobre a superfície."
+     },
+     {
+      "icone": "/img/categorias/2026-08-parafuso-esteira-icon.webp",
+      "titulo": "Parafusos de esteira",
+      "texto": "Específicos para a fixação de componentes do sistema de esteiras."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-parafusoP3.webp",
+    "/img/categorias/2026-08-parafuso-P2.webp",
+    "/img/categorias/2026-08-parafuso-P1.webp",
+    "/img/categorias/2026-08-parafuso-P4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Parafusos, Porcas e Arruelas",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de parafusos, porcas e arruelas vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de parafusos, porcas e arruelas para máquinas pesadas, incluindo diferentes classes de resistência, roscas e acabamentos, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o parafuso, porca ou arruela ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, das cargas suportadas e das dimensões da rosca e do ponto de fixação. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com parafusos, porcas e arruelas para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com parafusos, porcas e arruelas compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um parafuso, porca ou arruela precisa ser substituído?",
+     [
+      "Rosca danificada, corrosão, deformações, folgas excessivas na fixação e desgaste visível são alguns dos principais sinais de que a peça pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de parafusos, porcas e arruelas pelo código ou medida?",
+     [
+      "Sim. Podemos identificar a peça através do código gravado, da rosca ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "reparos-cilindros": {
+   "nome": "Reparos",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em reparos. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Reparos para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-reparo-main-s.webp",
+   "descricao": "Oferecemos reparos de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Reparos",
+      true
+     ],
+     [
+      " e Componentes Hidráulico",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-reparo-hid-icon.webp",
+      "titulo": "Kits de reparo hidráulico",
+      "texto": "Utilizados na recuperação de cilindros, bombas, comandos e outros componentes hidráulicos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-reparo-bom-hid-icon-Photoroom.webp",
+      "titulo": "Kits de reparo de cilindros hidráulicos",
+      "texto": "Compostos por vedações, gaxetas, raspadores, anéis e demais componentes."
+     },
+     {
+      "icone": "/img/categorias/2026-08-reparo-kit-icon.webp",
+      "titulo": "Kits de reparo de bombas hidráulicas",
+      "texto": "Destinados à recuperação de bombas e seus componentes internos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-reparo-com-hid-icon.webp",
+      "titulo": "Kits de reparo de comandos hidráulicos",
+      "texto": "Utilizados na manutenção e recuperação de válvulas e comandos."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-reparo-P1.webp",
+    "/img/categorias/2026-08-reparo-P2.webp",
+    "/img/categorias/2026-08-reparo-P3.webp",
+    "/img/categorias/2026-08-reparo-P4.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Reparo",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de reparos em máquinas pesadas vocês realizam?",
+     [
+      "Realizamos reparos completos em componentes de máquinas pesadas, incluindo sistemas hidráulicos, mancais, rolamentos, cilindros e demais peças estruturais, conforme a necessidade de cada equipamento."
+     ]
+    ],
+    [
+     "Como saber se minha máquina precisa de reparo?",
+     [
+      "A necessidade de reparo depende do modelo do equipamento, do desgaste apresentado, das condições de uso e do histórico de manutenção. Nossa equipe pode auxiliar na avaliação e no diagnóstico correto.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês atendem diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Realizamos reparos compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para avaliações ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um rolamento precisa ser substituído?",
+     [
+      "Ruídos anormais, folgas excessivas, superaquecimento, vibrações e desgaste visível são alguns dos principais sinais de que o rolamento pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de rolamentos pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o rolamento através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "retentores": {
+   "nome": "Retentores",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em retentores. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Retentores para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-retentores-main-icon.webp",
+   "descricao": "Oferecemos Retentores de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Retentores",
+      true
+     ],
+     [
+      " e Componentes de Vedação",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-retentores-oleo-icon.webp",
+      "titulo": "Retentores de óleo",
+      "texto": "Utilizados para impedir vazamentos de óleo em eixos e componentes rotativos."
+     },
+     {
+      "icone": "/img/categorias/2026-08-retentor-graxa-icon.webp",
+      "titulo": "Retentores de graxa",
+      "texto": "indicados para manter a lubrificação interna e impedir a entrada de contaminantes."
+     },
+     {
+      "icone": "/img/categorias/2026-08-retentor-eixo-icon.webp",
+      "titulo": "Retentores de eixo",
+      "texto": "utilizados na vedação de eixos rotativos em diferentes componentes da máquina."
+     },
+     {
+      "icone": "/img/categorias/2026-08-Retentor-cubo-icon.webp",
+      "titulo": "Retentores de cubo",
+      "texto": "Aplicados em cubos de rodas e sistemas de transmissão."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-retentorP4.webp",
+    "/img/categorias/2026-08-retentorP3.webp",
+    "/img/categorias/2026-08-retentorP2.webp",
+    "/img/categorias/2026-08-retentorP1.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "retentor",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de retentores vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de retentores para máquinas pesadas, incluindo modelos simples labiais, duplos labiais, com mola e reforço metálico, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o retentor ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, do tipo de fluido vedado e das dimensões do eixo e do alojamento. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com retentores para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com retentores compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um retentor precisa ser substituído?",
+     [
+      "Vazamentos de óleo ou graxa, ressecamento e endurecimento da borracha, trincas visíveis, desgaste do lábio de vedação e contaminação do fluido são alguns dos principais sinais de que o retentor pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de retentores pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o retentor através do código gravado na peça ou pelas medidas (diâmetro interno, diâmetro externo e espessura) e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "rolamentos": {
+   "nome": "Rolamentos",
+   "mensagem": "Olá! Vim pelo site da VJM e tenho interesse em rolamentos. Gostaria de verificar disponibilidade e aplicações.",
+   "titulo": [
+    [
+     "Rolamentos para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-rolamentos-news.webp",
+   "descricao": "Oferecemos rolamentos de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Rolamentos",
+      true
+     ],
+     [
+      " e Componentes de Transmissão",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-rolamentos-agulha-icon.webp",
+      "titulo": "Rolamentos de agulha",
+      "texto": "Utilizam rolos com diâmetro muito pequeno e comprimento maior."
+     },
+     {
+      "icone": "/img/categorias/2026-08-rolamentos-rolos-cilindricos-icon.webp",
+      "titulo": "Rolamentos de rolos cilíndricos",
+      "texto": "Suportam cargas radiais extremamente pesadas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-rolamentos-rolos-esfericos-icon.webp",
+      "titulo": "Rolamentos de rolos esféricos",
+      "texto": "Possuem rolos em formato de barril e toleram desalinhamentos angulares."
+     },
+     {
+      "icone": "/img/categorias/2026-08-rolamentos-rolos-conicos.webp",
+      "titulo": "Rolamentos de Rolos Cônicos",
+      "texto": "Suportam cargas radiais e axiais combinadas em um único sentido."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-rolamentoSena3.webp",
+    "/img/categorias/2026-08-rolamentoSena1.webp",
+    "/img/categorias/2026-08-rolamentoSena2-1.webp",
+    "/img/categorias/2026-08-rolamentoSena4-1.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Rolamento",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de rolamentos vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de rolamentos para máquinas pesadas, incluindo modelos rígidos de esferas, rolos cilíndricos, rolos cônicos, autocompensadores e agulhas, conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o rolamento ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, da aplicação, das cargas suportadas e das dimensões do alojamento e do eixo. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com rolamentos para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com rolamentos compatíveis com diversas marcas e modelos de máquinas pesadas, atendendo aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para medidas ou especificações específicas, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um rolamento precisa ser substituído?",
+     [
+      "Ruídos anormais, folgas excessivas, superaquecimento, vibrações e desgaste visível são alguns dos principais sinais de que o rolamento pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de rolamentos pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o rolamento através do código gravado na peça ou pelas medidas e características da aplicação, facilitando a substituição correta."
+     ]
+    ]
+   ]
+  },
+  "terminais": {
+   "nome": "Terminais",
+   "mensagem": "Olá! Vim pelo site e tenho interesse em terminais. Gostaria de mais informações.",
+   "titulo": [
+    [
+     "Terminais para ",
+     false
+    ],
+    [
+     "Máquinas",
+     true
+    ],
+    [
+     " Pesadas",
+     false
+    ]
+   ],
+   "imagem": "/img/categorias/2026-08-terminal-main.webp",
+   "descricao": "Oferecemos Terminais de alta qualidade para garantir máximo desempenho, resistência e precisão em diferentes aplicações industriais.",
+   "destaques": [
+    "+16 mil itens em estoque",
+    "Atendimento especializado",
+    "Envio para todo o Brasil"
+   ],
+   "solucao": "",
+   "linha": {
+    "titulo": [
+     [
+      "Terminais",
+      true
+     ],
+     [
+      " e Componentes Hidráulicos",
+      false
+     ]
+    ],
+    "cartoes": [
+     {
+      "icone": "/img/categorias/2026-08-terminal-hid-icon.webp",
+      "titulo": "Terminais Hidráulicos",
+      "texto": "Utilizados na conexão de mangueiras hidráulicas."
+     },
+     {
+      "icone": "/img/categorias/2026-08-terminal-pren-icon.webp",
+      "titulo": "Terminais prensáveis",
+      "texto": "Fixados à mangueira por prensagem, oferecendo alta resistência."
+     },
+     {
+      "icone": "/img/categorias/2026-08-terminal-45-icon.webp",
+      "titulo": "Terminais 45°",
+      "texto": "Facilitam a instalação quando há necessidade de mudança moderada de direção."
+     },
+     {
+      "icone": "/img/categorias/2026-08-terminal-90-icon.webp",
+      "titulo": "Terminais 90°",
+      "texto": "Utilizados para mudanças de direção mais acentuadas e melhor acomodação da mangueira."
+     },
+     {
+      "icone": "/img/categorias/2026-07-ferramentas-v-icon.png",
+      "titulo": "Variedades de itens e marcas",
+      "texto": "Conforme a necessidade da aplicação e especificações apresentadas pelo cliente."
+     }
+    ]
+   },
+   "fluxo": [
+    {
+     "titulo": "Você envia a referência",
+     "texto": "Referência, medida ou foto da peça pelo WhatsApp."
+    },
+    {
+     "titulo": "Identificamos a peça",
+     "texto": "Localizamos a referência compatível no estoque."
+    },
+    {
+     "titulo": "Confirmamos condições",
+     "texto": "Disponibilidade, prazo e valor com você."
+    },
+    {
+     "titulo": "Enviamos",
+     "texto": "Despacho para todo o Brasil."
+    }
+   ],
+   "vantagens": [
+    {
+     "titulo": "Amplo Estoque",
+     "texto": "Mais de 16 mil itens para diferentes necessidades de manutenção e reposição."
+    },
+    {
+     "titulo": "Atendimento Especializado",
+     "texto": "Nossa equipe auxilia você a identificar a solução adequada para sua máquina."
+    },
+    {
+     "titulo": "Variedade de Aplicações",
+     "texto": "Soluções para diferentes marcas, modelos e sistemas hidráulicos."
+    },
+    {
+     "titulo": "Envio para Todo o Brasil",
+     "texto": "Atendimento para clientes de diferentes regiões do país."
+    }
+   ],
+   "galeria": [
+    "/img/categorias/2026-08-terminal-1-slide.webp",
+    "/img/categorias/2026-08-terminal-2-slide.webp",
+    "/img/categorias/2026-08-terminal-3-slide.webp",
+    "/img/categorias/2026-08-terminal-4-slide.webp"
+   ],
+   "maquinas": true,
+   "ajuda": [
+    [
+     " Não Sabe Qual ",
+     false
+    ],
+    [
+     "Terminal",
+     true
+    ],
+    [
+     " Precisa? ",
+     false
+    ]
+   ],
+   "perguntas": [
+    [
+     "Quais tipos de terminais vocês trabalham?",
+     [
+      "Trabalhamos com uma ampla linha de terminais hidráulicos para máquinas pesadas, incluindo terminais prensados, rosqueados, flangeados e engates rápidos, retos ou em ângulo (45° e 90°), conforme a necessidade de cada aplicação."
+     ]
+    ],
+    [
+     "Como escolher o terminal ideal para minha máquina?",
+     [
+      "A escolha depende do modelo do equipamento, do tipo de rosca ou conexão, da pressão de trabalho e do diâmetro da mangueira. Nossa equipe pode auxiliar na identificação da peça correta.",
+      "Consulte nossa equipe para verificar a disponibilidade."
+     ]
+    ],
+    [
+     "Vocês trabalham com terminais para diferentes marcas de máquinas pesadas?",
+     [
+      "Sim. Trabalhamos com terminais compatíveis com diversas marcas e modelos de máquinas pesadas, cobrindo roscas BSP, NPT e JIC, para aplicações nos segmentos de construção, mineração, agrícola e industrial.",
+      "Para roscas ou diâmetros específicos, consulte nossa equipe."
+     ]
+    ],
+    [
+     "Como saber se um terminal precisa ser substituído?",
+     [
+      "Vazamentos na conexão, rosca desgastada ou espanada, corrosão, trincas no corpo da peça e dificuldade para vedar sob pressão são alguns dos principais sinais de que o terminal pode precisar de substituição."
+     ]
+    ],
+    [
+     "Vocês ajudam na identificação de terminais pelo código ou medida?",
+     [
+      "Sim. Podemos identificar o terminal através do código gravado na peça ou pelo tipo de rosca, diâmetro e ângulo de conexão, facilitando a substituição correta e evitando incompatibilidades."
+     ]
+    ]
+   ]
+  }
+ },
+ "maquinas": [
+  [
+   "Escavadeiras",
+   "/img/categorias/2026-07-escavadeiras-img-web.webp"
+  ],
+  [
+   "Retroescavadeiras",
+   "/img/categorias/2026-07-retroescavadeira.webp"
+  ],
+  [
+   "Pás Carregadeiras",
+   "/img/categorias/2026-07-Pas-Carregadeiras-img-web.webp"
+  ],
+  [
+   "Motoniveladoras",
+   "/img/categorias/2026-07-Motoniveladoras-img-web.webp"
+  ],
+  [
+   "Minicarregadeiras",
+   "/img/categorias/2026-07-Minicarregadeiras-img-web.webp"
+  ],
+  [
+   "Rolos Compactadores",
+   "/img/categorias/2026-07-Rolos-Compactadores-img-web.webp"
+  ],
+  [
+   "Tratores Esteira",
+   "/img/categorias/2026-07-Tratores-Esteira-img-web.webp"
+  ]
+ ]
+}

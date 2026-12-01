@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-nav: 'Segoe UI', system-ui, sans-serif;
+
+  --color-grafite: #262523;
+  --color-ambar: #e8a028;
+  --color-amarelo: #fdc516;
+  --color-whatsapp: #25d366;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-grafite);
+}
