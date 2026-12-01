@@ -4,7 +4,14 @@ import { BotaoWhatsApp, Titulo } from './ui.jsx'
 export default function Atendimento() {
   return (
     <>
-      <section className="bg-[#1a1a1a] px-4 py-16">
+      <section className="relative isolate overflow-hidden bg-[#1a1a1a] px-4 py-16">
+        {/* escavadeira grande e escurecida, ao fundo, do lado direito */}
+        <img
+          src="/img/categorias/2026-07-escavadeiras-img-web.webp"
+          alt=""
+          loading="lazy"
+          className="pointer-events-none absolute top-6 -right-[25%] -z-10 w-[150%] max-w-none rotate-6 opacity-40 brightness-50 sm:-right-[10%] sm:w-[110%] lg:top-1/2 lg:-right-[15%] lg:w-[min(72%,1100px)] lg:-translate-y-1/2"
+        />
         <div className="mx-auto flex max-w-6xl flex-col items-center">
           <Titulo>Máquinas Atendidas</Titulo>
           <ul className="flex flex-wrap justify-center gap-5">
