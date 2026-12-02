@@ -1,5 +1,5 @@
 import { diferenciais, motivos } from '../dados.js'
-import { Titulo } from './ui.jsx'
+import { BotaoWhatsApp, Titulo } from './ui.jsx'
 import Video from './Video.jsx'
 
 export default function Empresa() {
@@ -14,13 +14,16 @@ export default function Empresa() {
           className="pointer-events-none absolute top-6 -left-[25%] -z-10 w-[150%] max-w-none -rotate-6 opacity-40 brightness-50 sm:-left-[10%] sm:w-[110%] lg:top-1/2 lg:w-[min(85%,1250px)] lg:-translate-y-1/2"
         />
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 lg:min-h-[720px] lg:grid-cols-[1fr_300px] lg:gap-16">
-          <div className="[text-shadow:0_2px_12px_rgb(0_0_0/0.8)]">
+          <div className="text-center [text-shadow:0_2px_12px_rgb(0_0_0/0.8)]">
             <p className="text-sm font-bold tracking-[0.15em] text-ambar uppercase">VJM Umuarama</p>
             <h2 className="mt-2 font-display text-4xl sm:text-5xl">Estrutura preparada para atender você.</h2>
             <p className="mt-4 text-lg text-white/80">
               Estoque amplo, corredores organizados, equipe especializada, atendimento ágil e
               expedição eficiente para entregar peças para máquinas pesadas em todo o Brasil.
             </p>
+            <div className="mt-8 flex justify-center">
+              <BotaoWhatsApp>Falar no WhatsApp</BotaoWhatsApp>
+            </div>
           </div>
           <Video arquivo="/video/estrutura.mp4" rotulo="Vídeo da estrutura da VJM" />
         </div>

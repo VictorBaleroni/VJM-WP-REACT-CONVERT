@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-[min(calc(100svh-93px),640px)] items-center justify-center overflow-hidden bg-[#22211f] px-4 py-14"
+      className="relative flex min-h-[min(calc(100svh-93px-140px),500px)] items-center justify-center overflow-hidden bg-[#22211f] px-4 py-10"
     >
       <img src={FOTO_FUNDO} alt="" className="absolute inset-0 size-full object-cover motion-safe:animate-aproximar" />
       <div className="absolute inset-0 bg-[#1e1d1b]/90" />
@@ -21,7 +21,7 @@ export default function Hero() {
 
       <div className="relative flex max-w-5xl flex-col items-center text-center">
         <p className="text-sm font-bold tracking-[0.15em] text-ambar uppercase motion-safe:animate-surgir">
-          Peças para máquinas pesadas
+          <span className="text-[#e53935]">VJM</span> Peças para máquinas pesadas
         </p>
 
         <h1 style={{ animationDelay: '150ms' }} className="mt-7 motion-safe:animate-surgir font-display text-[40px] leading-[1.1] text-[#f5f5f4] sm:text-[59px]">

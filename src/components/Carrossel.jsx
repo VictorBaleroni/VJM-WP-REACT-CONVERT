@@ -85,9 +85,8 @@ export default function Carrossel() {
   }, [])
 
   return (
-    <section className="bg-grafite pt-16 pb-10">
-      <h2 className="mb-10 px-4 text-center font-display text-4xl text-white sm:text-5xl">ENCONTRE A PEÇA QUE PROCURA</h2>
-      <div className="w-full overflow-hidden bg-amarelo p-0.5">
+    <section className="bg-amarelo py-3">
+      <div className="w-full overflow-hidden">
         <div
           ref={trilho}
           className="flex cursor-grab gap-5 overflow-x-auto scroll-smooth px-5 py-[5px] select-none [-webkit-overflow-scrolling:touch] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&.arrastando]:cursor-grabbing [&.arrastando]:scroll-auto"
