@@ -1,4 +1,4 @@
-import { maquinas, marcas, passos, perguntas } from '../dados.js'
+import { maquinas, marcas, passos } from '../dados.js'
 import { BotaoWhatsApp, Titulo } from './ui.jsx'
 
 export default function Atendimento() {
@@ -51,28 +51,6 @@ export default function Atendimento() {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      <section className="px-4 py-16">
-        <div className="mx-auto flex max-w-3xl flex-col items-center">
-          <Titulo>Perguntas Frequentes</Titulo>
-          <div className="w-full space-y-3">
-            {perguntas.map(([pergunta, resposta]) => (
-              <details key={pergunta} className="group rounded-lg border border-white/10 bg-white/5 px-5 py-4">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
-                  {pergunta}
-                  <span className="text-2xl text-ambar group-open:rotate-45">+</span>
-                </summary>
-                <p className="mt-3 text-white/70">{resposta}</p>
-              </details>
-            ))}
-          </div>
-          <p className="mt-10 mb-6 text-center text-white/70">
-            Ainda ficou com alguma dúvida? Nossa equipe está pronta para ajudar você a encontrar a
-            peça certa para sua máquina.
-          </p>
-          <BotaoWhatsApp>Falar com um especialista</BotaoWhatsApp>
         </div>
       </section>
     </>

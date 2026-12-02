@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 
 // Vídeo vertical (9:16) que toca quando aparece na tela e pausa quando sai.
 // Começa sem som: os navegadores bloqueiam reprodução automática com áudio.
-export default function Video({ arquivo, rotulo }) {
+export default function Video({ arquivo, rotulo, className = 'max-w-[300px]' }) {
   const ref = useRef(null)
 
   useEffect(() => {
@@ -33,7 +33,7 @@ export default function Video({ arquivo, rotulo }) {
       loop
       playsInline
       preload="metadata"
-      className="mx-auto aspect-[9/16] w-full max-w-[300px] rounded-lg bg-black object-cover shadow-lg"
+      className={`mx-auto aspect-[9/16] w-full rounded-lg bg-black object-cover shadow-lg ${className}`}
     />
   )
 }
