@@ -1,6 +1,5 @@
 import { Link, useSearchParams } from 'react-router'
 import { filtrarProdutos } from '../busca.js'
-import { IconeWhatsApp } from '../components/ui.jsx'
 import { whatsappUrl } from '../config.js'
 
 const grade =
@@ -85,16 +84,6 @@ export default function Produtos() {
           </ul>
         </div>
       </div>
-
-      <a
-        href={whatsappUrl()}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Falar pelo WhatsApp"
-        className="fixed right-4 bottom-4 z-40 flex size-[60px] items-center justify-center rounded-full bg-whatsapp text-white shadow-lg transition hover:scale-110 hover:shadow-[0_0_20px_2px_rgb(37_211_102/0.35)] [&_svg]:size-7"
-      >
-        <IconeWhatsApp />
-      </a>
     </>
   )
 }

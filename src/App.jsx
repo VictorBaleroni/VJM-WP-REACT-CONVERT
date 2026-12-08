@@ -2,6 +2,8 @@ import { useEffect } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router'
 import Footer from './components/Footer.jsx'
 import Header from './components/Header.jsx'
+import { WhatsAppFlutuante } from './components/ui.jsx'
+import dados from './dados-categorias.json'
 import Categoria from './pages/Categoria.jsx'
 import Inicio from './pages/Inicio.jsx'
 import Produtos from './pages/Produtos.jsx'
@@ -20,6 +22,14 @@ function Rolagem() {
   return null
 }
 
+function BotaoFlutuanteGlobal() {
+  const { pathname } = useLocation()
+  const slug = pathname.slice(1)
+  const mensagem = Object.hasOwn(dados.paginas, slug) ? dados.paginas[slug].mensagem || undefined : undefined
+
+  return <WhatsAppFlutuante mensagem={mensagem} />
+}
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -35,6 +45,7 @@ export default function App() {
           </Routes>
         </main>
         <Footer />
+        <BotaoFlutuanteGlobal />
       </div>
     </BrowserRouter>
   )

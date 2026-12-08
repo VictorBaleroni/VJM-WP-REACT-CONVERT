@@ -22,6 +22,20 @@ export function BotaoWhatsApp({ children, mensagem, className = '' }) {
   )
 }
 
+export function WhatsAppFlutuante({ mensagem }) {
+  return (
+    <a
+      href={whatsappUrl(mensagem)}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Falar pelo WhatsApp"
+      className="fixed right-4 bottom-4 z-40 flex size-[60px] items-center justify-center rounded-full bg-whatsapp text-white shadow-lg transition hover:scale-110 hover:shadow-[0_0_20px_2px_rgb(37_211_102/0.35)] [&_svg]:size-7"
+    >
+      <IconeWhatsApp />
+    </a>
+  )
+}
+
 export function Titulo({ sobre, children, claro = false }) {
   return (
     <div className="mb-10 flex flex-col items-center text-center">
