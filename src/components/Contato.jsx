@@ -48,7 +48,7 @@ const icones = {
 }
 
 const canais = [
-  { nome: 'WhatsApp', valor: CONTATO.whatsapp, url: whatsappUrl(), cor: 'bg-[#1ebe5a] text-white' },
+  { nome: 'WhatsApp', valor: CONTATO.whatsapp, url: whatsappUrl(), cor: 'bg-[#1ebe5a] text-white hover:shadow-[0_0_20px_2px_rgb(37_211_102/0.35)]' },
   { nome: 'Telefone', valor: CONTATO.telefone, url: CONTATO.telefoneUrl, cor: 'bg-[#2f6fb5] text-white' },
   { nome: 'E-mail', valor: CONTATO.email, url: `mailto:${CONTATO.email}`, cor: 'bg-[#c0392b] text-white' },
   { nome: 'Mercado Livre', valor: 'Nossa loja', url: CONTATO.mercadoLivre, cor: 'bg-[#ffe600] text-grafite' },

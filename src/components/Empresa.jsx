@@ -1,4 +1,4 @@
-import { diferenciais, motivos } from '../dados.js'
+import { motivos } from '../dados.js'
 import { BotaoWhatsApp, Titulo } from './ui.jsx'
 import Video from './Video.jsx'
 
@@ -31,15 +31,6 @@ export default function Empresa() {
 
       <div className="bg-[#f5f5f5] px-4 py-16 text-grafite">
         <div className="mx-auto max-w-6xl">
-          <ul className="mb-16 grid gap-5 sm:grid-cols-3">
-            {diferenciais.map((d) => (
-              <li key={d.titulo} className="flex flex-col items-center gap-4 rounded-lg border-b-4 border-ambar bg-white p-6 text-center font-bold shadow-md">
-                <img src={d.icone} alt="" className="h-14 w-14 object-contain" />
-                {d.titulo}
-              </li>
-            ))}
-          </ul>
-
           <Titulo claro>Por que comprar na VJM?</Titulo>
           <ul className="flex flex-wrap justify-center gap-5">
             {motivos.map((m) => (

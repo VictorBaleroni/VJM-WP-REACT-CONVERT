@@ -6,35 +6,29 @@ export const categorias = [
     slug: 'mangueiras-hidraulicas',
     linha: 'Linha Hidráulica',
     imagem: '/img/mangueiras.webp',
-    itens: ['Mangueiras hidráulicas', 'Conexões hidráulicas', 'Terminais', 'Engates e componentes', 'Mangueiras sob medida'],
+    alt: 'Mangueiras Hidráulicas',
   },
   {
     nome: 'Terminais',
     slug: 'terminais',
     linha: 'Alta Pressão',
     imagem: '/img/terminais.webp',
-    itens: ['Terminais hidráulicos', 'Terminais prensáveis', 'Terminais 45°', 'Terminais 90°'],
+    alt: 'Conexões e Terminais',
   },
   {
     nome: 'Filtros',
     slug: 'filtros',
     linha: 'Filtragem',
     imagem: '/img/filtros.webp',
-    itens: ['Filtros de óleo', 'Filtros de combustível', 'Filtros de ar do motor', 'Filtros separadores de água'],
+    alt: 'Filtros',
   },
   {
     nome: 'Componentes',
     slug: 'componentes-bombas-hidraulicas',
     linha: 'Complementos',
     imagem: '/img/componentes.webp',
-    itens: ['Engrenagens hidráulicas', 'Eixos de acionamento', 'Blocos de cilindros', 'Placas de pressão'],
+    alt: 'Acessórios e Componentes',
   },
-]
-
-export const diferenciais = [
-  { titulo: 'Entrega em todo Brasil', icone: '/img/delivery.png' },
-  { titulo: 'Produtos Originais', icone: '/img/medalha.png' },
-  { titulo: 'Atendimento especializado', icone: '/img/servico.png' },
 ]
 
 export const motivos = [

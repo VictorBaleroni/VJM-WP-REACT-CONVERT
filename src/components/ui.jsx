@@ -14,7 +14,7 @@ export function BotaoWhatsApp({ children, mensagem, className = '' }) {
       href={whatsappUrl(mensagem)}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex h-[58px] items-center justify-center gap-3 rounded-lg bg-whatsapp px-8 font-bold text-white transition hover:-translate-y-0.5 hover:brightness-110 ${className}`}
+      className={`inline-flex h-[58px] items-center justify-center gap-3 rounded-lg bg-whatsapp px-8 font-bold text-white transition hover:-translate-y-0.5 hover:brightness-110 hover:shadow-[0_0_20px_2px_rgb(37_211_102/0.35)] ${className}`}
     >
       <IconeWhatsApp />
       {children}
