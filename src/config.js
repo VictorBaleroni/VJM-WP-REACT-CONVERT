@@ -6,6 +6,12 @@ export function whatsappUrl(mensagem = 'Olá! Vim pelo site e gostaria de solici
 
 export const FOTO_FUNDO = '/img/fachada.jpg'
 
+export const EMPRESA = {
+  razaoSocial: 'V. J. M. Comércio de Peças Para Máquinas LTDA',
+  cnpj: '06.165.408/0001-08',
+  endereco: 'Avenida Ângelo Moreira da Fonseca, 3040 — Zona I-A, Umuarama/PR',
+}
+
 export const CONTATO = {
   whatsapp: '(44) 92000-4340',
   telefone: '(44) 3639-0090',
